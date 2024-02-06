@@ -1,4 +1,4 @@
-Pour mettre facilement un routage des pages du site.
+Pour mettre facilement un routage des pages du site. Pour éviter d'afficher le get sur le chemin de la page, pour afficher une page.
 
 Pas besoin de base de données, pas de configuration pour l'utiliser.
 
