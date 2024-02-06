@@ -6,11 +6,17 @@ Vous devez utiliser la classe "RouteMain" :
 
 Pour insérer une image ou css sur la page : 
 
-`$img = $routeMain->pathFile("image.png");`
+Vous devez entrer un chemin relatif du fichier à partir de la page principale qui utilise le routage.
+
+Exemple : Si vous placez le css dans un dossier du nom "css", il faudra entrer le chemin "css/style.css".
 
 `$css = $routeMain->pathFile("style.css");`
 
+`$img = $routeMain->pathFile("image.png");`
+
 Pour insérer un lien : 
+
+Vous devez entrer un chemin relatif du lien à partir de la page principale qui utilise le routage.
 
 `$lien = $routeMain->path("page1/item1");`
 
