@@ -1,0 +1,25 @@
+## Comment l'utiliser (img, css, lien) ?
+
+Vous devez utiliser la classe "RouteMain" : 
+
+`$routeMain = new RouteMain();`
+
+Pour insérer une image ou css sur la page : 
+
+`$img = $routeMain->pathFile("image.png");`
+
+`$css = $routeMain->pathFile("style.css");`
+
+Pour insérer un lien : 
+
+`$lien = $routeMain->path("page1/item1");`
+
+Le programme va créer le chemin d'accès au fichier, pour que celui-ci soit toujours visible. Qu'il est ou non un routage des pages.
+
+Avec le routage : 
+
+![exemple 3 routage page](https://pctronique.github.io/pctrouting/doc/Screenshot_20240205_093241.png)
+
+Sans le routage : 
+
+![exemple 3 non routage de la page](https://pctronique.github.io/pctrouting/doc/Screenshot_20240205_093418.png)
